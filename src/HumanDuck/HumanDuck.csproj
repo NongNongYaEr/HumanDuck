@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationDefaultFont>Microsoft YaHei UI, 9pt</ApplicationDefaultFont>
+    <PlatformTarget>x64</PlatformTarget>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>HumanDuck</AssemblyName>
+    <Product>Human鸭</Product>
+    <ApplicationManifest>HumanDuck.app.manifest</ApplicationManifest>
+    <Version>0.1.0</Version>
+    <NuGetAudit>false</NuGetAudit>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="../ue/ImportHumanDuck.py;../ue/HumanDuckProjectContent.py;../ue/ExportHumanDuckFaceAnimation.py;../ue/ExportHumanDuckBodyAnimation.py;../ue/Import-HumanDuckCharacter.ps1;../ue/Install-HumanDuckUE.ps1;../ue/RenderHumanDuckLumen.py;../ue/Render-HumanDuckLumen.ps1" Link="UE/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <EmbeddedResource Include="FaceBoardLayout.json" />
+    <EmbeddedResource Include="humanduck_sculpt_exchange.py" LogicalName="HumanDuck.SculptExchange.Blender.py" />
+    <None Update="FaceBoardLayout-NOTICE.txt" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

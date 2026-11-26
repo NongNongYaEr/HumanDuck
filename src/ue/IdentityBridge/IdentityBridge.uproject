@@ -1,0 +1,18 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.8",
+  "Modules": [
+    { "Name": "HumanDuckIdentityBridge", "Type": "Editor", "LoadingPhase": "Default" }
+  ],
+  "Plugins": [
+    { "Name": "HumanDuckOffline", "Enabled": false },
+    { "Name": "MetaHuman", "Enabled": true },
+    { "Name": "MetaHumanCharacter", "Enabled": true },
+    { "Name": "MetaHumanCoreTech", "Enabled": true },
+    { "Name": "ChaosOutfitAsset", "Enabled": true },
+    { "Name": "IKRig", "Enabled": true },
+    { "Name": "RigLogic", "Enabled": true },
+    { "Name": "UdpMessaging", "Enabled": false },
+    { "Name": "TcpMessaging", "Enabled": false }
+  ]
+}

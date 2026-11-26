@@ -1,0 +1,24 @@
+{
+  "FileVersion": 3,
+  "Version": 37,
+  "VersionName": "2.26",
+  "FriendlyName": "HumanDuck Offline Assembly",
+  "Description": "Assembles locally fitted MetaHuman DNA into persistent Unreal assets.",
+  "Category": "MetaHuman",
+  "EnabledByDefault": true,
+  "SupportedTargetPlatforms": ["Win64"],
+  "Modules": [
+    { "Name": "HumanDuckOffline", "Type": "Editor", "LoadingPhase": "Default" }
+  ],
+  "Plugins": [
+    { "Name": "MetaHumanCharacter", "Enabled": true },
+    { "Name": "MetaHumanSDK", "Enabled": true },
+    { "Name": "MetaHumanCoreTech", "Enabled": true },
+    { "Name": "ChaosClothAsset", "Enabled": true },
+    { "Name": "ChaosOutfitAsset", "Enabled": true },
+    { "Name": "Dataflow", "Enabled": true },
+    { "Name": "HairStrands", "Enabled": true },
+    { "Name": "RigLogic", "Enabled": true },
+    { "Name": "PythonScriptPlugin", "Enabled": true }
+  ]
+}

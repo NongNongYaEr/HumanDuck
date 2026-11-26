@@ -1,0 +1,9 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.8",
+  "Modules": [{ "Name": "HumanDuckAcceptance", "Type": "Editor", "LoadingPhase": "Default" }],
+  "Plugins": [
+    { "Name": "PythonScriptPlugin", "Enabled": true }, { "Name": "RigLogic", "Enabled": true },
+    { "Name": "HumanDuckOffline", "Enabled": true }
+  ]
+}

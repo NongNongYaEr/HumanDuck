@@ -1,0 +1,3 @@
+#if defined(HUMANDUCK_BUILD_EMBEDDED_LIBRARY) && HUMANDUCK_BUILD_EMBEDDED_LIBRARY
+#include "UELibrary.cpp"
+#endif
